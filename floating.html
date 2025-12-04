@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        footer,header{
+            background-color: rgb(179, 74, 211);
+
+        }
+        .listStil {
+            list-style-type: none;
+
+            color: white;
+
+           
+            padding-left: 2px;
+            margin: 0px 0px 5px 0px;
+     
+        }
+
+        .listStil li {
+            margin: 2px 0px 5px 2px;
+            padding: 2px 15px 5px 8px;
+            background-color: purple;
+        }
+        .menu{
+/* min-width: 130px; */
+        /* width: 25 auto; */
+        width: 25%;
+        
+        }
+        .menu li:hover {
+            cursor: pointer;
+            background-color: rgb(145, 48, 145);
+        }
+        .content{
+            width: 75%;
+
+
+   
+        }
+       
+        h1{
+  margin: 0px 0px 0px 8px;
+        }
+        p{
+        margin: 3px 0px 0px 8px;
+        }
+        .clearfix::after{
+            content: "";
+            clear: both;
+            display: block;
+
+        }
+        .box{
+             float: left; 
+        }
+    </style>
+</head>
+
+<body>
+    <header class="baslik">
+        <h2>Header</h2>
+    </header>
+<main>
+<nav class="clearfix">
+        <div class="menu box">
+            <ul class="listStil">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Javascript</li>
+            </ul></div><div class="content box">
+                <h1>Komple Web Geliştirme Eğitimi</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure, veniam. Lorem ipsum dolor sit amet
+                    consectetur adipisicing elit. Dignissimos necessitatibus expedita praesentium placeat perferendis?
+                    Totam cumque voluptate ad! Inventore, ducimus! Lorem ipsum dolor sit amet consectetur adipisicing
+                    elit. 
+                </p>
+            </div>
+    </nav>
+</main>
+    
+    <footer>
+        <h2>
+            Footer
+        </h2>
+    </footer>
+</body>
+
+</html>
